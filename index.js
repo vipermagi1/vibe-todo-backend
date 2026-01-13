@@ -9,8 +9,8 @@ require('dotenv').config({ path: path.join(__dirname, '.env') });
 const todoRouter = require('./routes/todos');
 
 const app = express();
-// 포트 번호를 5500번으로 고정
-const PORT = 5500;
+// 포트 번호를 5500번으로 고정 (환경변수로 변경 가능)
+const PORT = process.env.PORT || 5500;
 
 // MongoDB 연결 URI (필요에 따라 수정하세요)
 const MONGO_URI =
